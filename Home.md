@@ -10,7 +10,13 @@ The software was developed as a Python 3 package and uses Qt for the GUI. The ob
 
 The GravTools python package is now available via pypi.org: [https://pypi.org/project/grav-toolbox/](https://pypi.org/project/grav-toolbox/)
 
-# Poster at 28th IUGG General Assembly 2023, Berlin
+# References
+
+## Poster at 28th IUGG General Assembly 2023, Berlin
 [Hellerschmied & Zehetmaier (2023) - GravTools - IUGG 2023.pdf](https://github.com/ahellers/GravTools/files/12122432/Hellerschmied.Zehetmaier.2023.-.GravTools.-.IUGG.2023.pdf)
+
+## Poster at GGHS 2024, Thessalokini, Greece, 4-6 Sept. 2024
+
+
 
 
