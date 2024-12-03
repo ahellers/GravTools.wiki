@@ -16,7 +16,6 @@ The GravTools python package is now available via pypi.org: [https://pypi.org/pr
 [Hellerschmied & Zehetmaier (2023) - GravTools - IUGG 2023.pdf](https://github.com/ahellers/GravTools/files/12122432/Hellerschmied.Zehetmaier.2023.-.GravTools.-.IUGG.2023.pdf)
 
 ## Poster at GGHS 2024, Thessalokini, Greece, 4-6 Sept. 2024
-
-
+[Hellerschmied (2024) - GravTools - GGHS2024 - poster.pdf](https://github.com/user-attachments/files/17992919/Hellerschmied.2024.-.GravTools.-.GGHS2024.-.poster.pdf)
 
 
