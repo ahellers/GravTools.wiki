@@ -10,7 +10,11 @@ The software was developed as a Python 3 package and uses Qt for the GUI. The ob
 
 The GravTools python package is now available via pypi.org: [https://pypi.org/project/grav-toolbox/](https://pypi.org/project/grav-toolbox/)
 
-# References
+# Reference
+
+Hellerschmied, A., Zehetmaier, B. (2023): GravTools: A software toolbox for the analysis of relative gravity surveys, XXVIII General Assembly of the International Union of Geodesy and Geophysics (IUGG) (Berlin 2023). https://doi.org/10.57757/IUGG23-0864
+
+# Publications
 
 ## Poster at 28th IUGG General Assembly 2023, Berlin
 [Hellerschmied & Zehetmaier (2023) - GravTools - IUGG 2023.pdf](https://github.com/ahellers/GravTools/files/12122432/Hellerschmied.Zehetmaier.2023.-.GravTools.-.IUGG.2023.pdf)
